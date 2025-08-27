@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="proyecto.css">
+    <title>Clima al Instante</title>
+</head>
+<body>
+
+    <header>
+        <h1>Clima al Instante</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Pronóstico</a></li>
+                <li><a href="#">Ciudades</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="busqueda-clima">
+            <h2>Busca el clima de tu ciudad</h2>
+            <form>
+                <label for="ciudad">Ciudad:</label>
+                <input type="text" id="ciudad" name="ciudad" placeholder="Ej: Madrid, Bogotá, CDMX">
+                <button type="submit">Consultar</button>
+            </form>
+        </section>
+
+        <section id="resultado-clima">
+            <h2>Resultados</h2>
+            <article>
+                <h3>Ciudad: <span id="nombre-ciudad">---</span></h3>
+                <p>Temperatura: <span id="temperatura">--°C</span></p>
+                <p>Humedad: <span id="humedad">--%</span></p>
+                <p>Condición: <span id="condicion">---</span></p>
+            </article>
+        </section>
+
+        <section id="informacion-extra">
+            <h2>Información del clima</h2>
+
+            <ul>
+           <h2><li>¿Cómo se mide la temperatura?</li></h2>
+        <p>
+         La temperatura se mide con termómetros que pueden ser de mercurio, alcohol o digitales. 
+         Hoy en día, la mayoría de estaciones meteorológicas utilizan sensores electrónicos para 
+         obtener datos precisos y en tiempo real.
+        </p>
+
+            <h2><li>Consejos para días lluviosos</li></h2>
+        <p>
+         Llevar paraguas o impermeable, usar calzado antideslizante y evitar zonas inundadas 
+         son medidas importantes para mantenerse seguro. Además, es recomendable salir con tiempo 
+         extra, ya que la movilidad suele ser más lenta.
+        </p>
+
+
+            <h2><li>Impacto del clima en la salud</li></h2>
+        <p>
+         El clima puede afectar nuestro bienestar físico y mental. El frío extremo aumenta 
+         el riesgo de enfermedades respiratorias, mientras que el calor intenso puede causar 
+         deshidratación y golpes de calor. Mantenerse informado ayuda a prevenir riesgos.
+        </p>
+
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Clima al Instante. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
